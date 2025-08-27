@@ -1,3 +1,5 @@
+// Function to find the factorial of a number
+
 function findFactorial(num) {
   if (num == 0 || num == 1) {
     return 1;
